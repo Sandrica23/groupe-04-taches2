@@ -18,5 +18,3 @@ Ouvrir le fichier index.html dans un navigateur, saisir une tâche puis cliquer 
 - Ajouter une tâche (un champ vide est ignoré)
 - Barrer une tâche d'un clic
 - Compter les tâches restantes
-git add README.md
-git commit -m "Ajout de la section Fonctionnalites"
