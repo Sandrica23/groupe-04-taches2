@@ -12,3 +12,9 @@ Projet réalisé seule : j'assure les quatre rôles.
 | M2 CSS | feature-css | style.css | SANDRICA|
 | M3 JavaScript | feature-js | script.js | SANDRICA |
 | M4 Intégration | feature-readme | README.md | SANDRICA|
+## Utilisation
+Ouvrir le fichier index.html dans un navigateur, saisir une tâche puis cliquer sur « Ajouter ».
+## Fonctionnalités
+- Ajouter une tâche (un champ vide est ignoré)
+- Barrer une tâche d'un clic
+- Compter les tâches restantes
