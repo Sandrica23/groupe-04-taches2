@@ -14,3 +14,9 @@ Projet réalisé seule : j'assure les quatre rôles.
 | M4 Intégration | feature-readme | README.md | SANDRICA|
 ## Utilisation
 Ouvrir le fichier index.html dans un navigateur, saisir une tâche puis cliquer sur « Ajouter ».
+## Fonctionnalités
+- Ajouter une tâche (un champ vide est ignoré)
+- Barrer une tâche d'un clic
+- Compter les tâches restantes
+git add README.md
+git commit -m "Ajout de la section Fonctionnalites"
