@@ -18,3 +18,12 @@ Ouvrir le fichier index.html dans un navigateur, saisir une tâche puis cliquer 
 - Ajouter une tâche (un champ vide est ignoré)
 - Barrer une tâche d'un clic
 - Compter les tâches restantes
+## Intégration continue
+![CI](https://github.com/Sandrica23/groupe-04-taches2/actions/workflows/ci.yml/badge.svg)
+
+## Docker
+```
+docker compose up -d --build
+docker compose down
+```
+Application disponible sur http://localhost:8080
