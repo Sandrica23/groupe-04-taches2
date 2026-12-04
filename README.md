@@ -1,0 +1,14 @@
+# Liste de tâches
+
+Application web de suivi de tâches en HTML, CSS et JavaScript.
+On peut ajouter une tâche, la barrer d'un clic et voir le nombre de tâches restantes.
+## Répartition des rôles
+
+Projet réalisé seule : j'assure les quatre rôles.
+
+| Rôle | Branche | Fichier | Responsable |
+|------|---------|---------|-------------|
+| M1 HTML | feature-html | index.html | SANDRICA|
+| M2 CSS | feature-css | style.css | SANDRICA|
+| M3 JavaScript | feature-js | script.js | SANDRICA |
+| M4 Intégration | feature-readme | README.md | SANDRICA|
